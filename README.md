@@ -38,7 +38,7 @@ pip install -r requirements.txt
 cp .env.example .env
 ```
 
-2. Fill out GITHUB_TOKEN, YOUTRACK_TOKEN, YOUTRACK_BASE_URL in .env
+2. Fill out GITHUB_TOKEN, YOUTRACK_TOKEN, YOUTRACK_BASE_URL, YOUTRACK_PROJECT_ID in .env
 
 ### 3. Run program
 ```bash
