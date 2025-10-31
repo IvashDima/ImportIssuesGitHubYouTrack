@@ -11,7 +11,6 @@ load_dotenv()
 def run_import():
     owner = input("Enter GitHub owner (e.g., octocat): ")
     repo = input("Enter GitHub repo (e.g., Hello-World): ")
-
     # owner = os.getenv("OWNER")
     # repo = os.getenv("REPO")
 
